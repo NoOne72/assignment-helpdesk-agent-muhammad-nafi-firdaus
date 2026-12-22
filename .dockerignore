@@ -1,0 +1,14 @@
+@'
+.git
+.gitignore
+.env
+.env.*
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+.vscode
+.idea
+README.md
+'@ | Set-Content -Path .dockerignore -Encoding ascii
